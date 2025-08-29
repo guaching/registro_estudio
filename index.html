@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Horas de Estudio – Angelito Belén López</title>
+  <meta name="description" content="Portafolio simple para registrar horas de teoría y práctica por tema." />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <style>
+    body { background: #f8fafc; color: #0f172a; }
+    .headline { letter-spacing: .5px; }
+    .photo { width: 96px; height: 96px; object-fit: cover; border-radius: 50%; border: 3px solid #e2e8f0; }
+    .card { border-color: #e5e7eb; }
+    .table thead th { background: #f1f5f9; }
+    .muted { color: #64748b; }
+    .container-narrow { max-width: 900px; }
+  </style>
+</head>
+<body>
+  <main class="container container-narrow py-5">
+    <!-- Encabezado / Presentación -->
+    <header class="d-flex flex-column align-items-center text-center mb-4">
+      <img src="foto.jpg" alt="Foto de perfil de Angelito Belén López" class="photo mb-3" />
+      <h1 class="h3 fw-semibold headline mb-1">Angelito Belén López</h1>
+      <p class="muted mb-0">Registro de estudio – Temas, horas teóricas y prácticas</p>
+    </header>
+
+    <!-- Tabla simple de registro -->
+    <section>
+      <div class="card shadow-sm">
+        <div class="card-body p-0">
+          <div class="table-responsive">
+            <table class="table table-borderless align-middle mb-0">
+              <thead>
+                <tr>
+                  <th class="ps-4" style="width:55%;">Tema</th>
+                  <th class="text-end" style="width:22.5%;">Horas teóricas</th>
+                  <th class="text-end pe-4" style="width:22.5%;">Horas prácticas</th>
+                </tr>
+              </thead>
+              <tbody>
+                <!-- ===== Ejemplos. Duplica <tr> y edita a mano ===== -->
+                <tr>
+                  <td class="ps-4">Python</td>
+                  <td class="text-end">9</td>
+                  <td class="text-end pe-4">15</td>
+                </tr>
+                <tr>
+                  <td class="ps-4">Django</td>
+                  <td class="text-end">4</td>
+                  <td class="text-end pe-4">6</td>
+                </tr>
+                <!-- ===== Fin de ejemplos ===== -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pie minimal -->
+    <footer class="text-center mt-4 small muted">
+      Registro Completo de mis horas de estudio y practica
+    </footer>
+  </main>
+</body>
+</html>
+
